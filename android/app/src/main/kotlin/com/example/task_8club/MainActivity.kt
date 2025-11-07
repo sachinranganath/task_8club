@@ -1,0 +1,5 @@
+package com.example.task_8club
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
